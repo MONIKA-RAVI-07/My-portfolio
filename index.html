@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS (Animations on Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper.js (Certificates Carousel) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <div class="logo">MyPortfolio</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="theme-toggle">🌙</div>
+</nav>
+
+<!-- Hero Section -->
+<header>
+    <h1 data-aos="fade-down">Hi, I'm <span>Your Name</span></h1>
+    <p data-aos="fade-up">Web Developer | Designer | Problem Solver</p>
+    <a href="#contact" class="btn" data-aos="zoom-in">Get in Touch</a>
+</header>
+
+<!-- About Section -->
+<section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>I'm a passionate developer who loves creating interactive web applications. I specialize in front-end and full-stack development.</p>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2 data-aos="fade-up">Projects</h2>
+    <div class="projects-container">
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <h3>Project One</h3>
+            <p>A cool project built using HTML, CSS, and JS.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>Project Two</h3>
+            <p>Another project showcasing advanced techniques.</p>
+            <a href="#" target="_blank">View Project</a>
+        </div>
+    </div>
+</section>
+
+<!-- Certificates Section -->
+<section id="certificates">
+    <h2 data-aos="fade-up">Certificates</h2>
+    <div class="swiper-container" data-aos="fade-up">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="certificates/cert1.jpg" alt="Certificate 1">
+                <p>Certificate Name 1</p>
+            </div>
+            <div class="swiper-slide">
+                <img src="nptel.jpg.pdf" alt="Certificate 2"
+>
+                <p>nptel</p>
+                <a href="nptel.jpg.pdf" target="_blank">Download Certificate nptel</a>
+
+            </div>
+        </div>
+        <!-- Swiper navigation -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2 data-aos="fade-up">Contact Me</h2>
+    <form id="contactForm" data-aos="fade-up">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Your Name. All rights reserved.</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+<script>
+    AOS.init(); // Initialize scroll animations
+
+    // Initialize Swiper carousel
+    const swiper = new Swiper('.swiper-container', {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        loop: true
+    });
+</script>
+</body>
+</html>
